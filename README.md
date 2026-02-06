@@ -1,4 +1,14 @@
-## Hi there 👋
+# Giorgi Konjaria
+
+## Description
+My target IT career is Full-Stack Web Developer, and I am also interested in AI, data analysis, and UI/UX design.
+
+## Tech Stack
+HTML, CSS, JavaScript, SQL;
+Figma AI, ChatGPT.
+
+## Links
+https://www.linkedin.com/in/giorgi-konjaria-4207773a8/
 
 <!--
 **IntuitiveMoon/IntuitiveMoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
